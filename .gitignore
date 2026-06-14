@@ -1,0 +1,3 @@
+# local dev-only files (not needed for hosting)
+server.ps1
+.claude/
